@@ -1,0 +1,18 @@
+name: MagmaCombat
+version: 1.0
+main: ru.magmaworld.combat.MagmaCombat
+api-version: '1.21'
+author: MagmaWorld
+commands:
+  magmacombat:
+    description: Перезагрузка плагина
+    aliases: [mccombat, combat]
+    permission: magmacombat.admin
+permissions:
+  magmacombat.admin:
+    description: Доступ к админ-командам
+    default: op
+  magmacombat.bypass:
+    description: Иммунитет к режиму боя
+    default: false
+    
