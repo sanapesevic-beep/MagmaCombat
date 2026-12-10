@@ -137,7 +137,7 @@ public class MagmaCombat extends JavaPlugin implements Listener {
             try {
                 overlay = BossBar.Overlay.valueOf(getConfig().getString("bossbar.style", "SOLID").toUpperCase());
             } catch (Exception e) {
-                overlay = BossBar.Overlay.SOLID;
+                overlay = BossBar.Overlay.PROGRESS;
             }
 
             String titleRaw = getConfig().getString("bossbar.title", "")
