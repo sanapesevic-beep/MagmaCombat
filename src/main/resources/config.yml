@@ -1,0 +1,45 @@
+# Время режима боя в секундах
+combat-time: 30
+
+# Настройки BossBar (полоска сверху экрана)
+bossbar:
+  enabled: true
+  title: "<gradient:#9D00FF:#FF2A1F><bold>⚔ ВЫ В PVP-РЕЖИМЕ!</bold></gradient> <dark_gray>|</dark_gray> <white>До конца: <gold><bold>{time} сек.</bold></gold></white>"
+  color: "RED"
+  style: "SOLID"
+
+# Настройки боковой панельки (временный скорборд во время боя)
+scoreboard:
+  enabled: true
+  title: "<gradient:#9D00FF:#FF2A1F><bold>MAGMAWORLD</bold></gradient> <dark_gray>|</dark_gray> <red><bold>PVP</bold></red>"
+  lines:
+    - ""
+    - "<white>До конца боя: <gold><bold>{time} сек.</bold></gold>"
+    - ""
+    - "<white>Ваши противники:"
+    - "{opponents}"
+    - ""
+    - "<gradient:#9D00FF:#FF5500>t.me/magmaworldAnarchy</gradient>"
+  opponent-format: " <red>⚔</red> <white>{name}</white> <dark_gray>(</dark_gray><red>{hp}❤</red><dark_gray>)</dark_gray>"
+  no-opponents: " <gray>Нет активных целей</gray>"
+
+# Ограничения в бою
+restrictions:
+  disable-fly: true
+  disable-elytra: true
+  disable-ender-pearl: false
+  disable-chorus: true
+  block-all-commands: true
+  allowed-commands: []
+
+# Сообщения в чат
+messages:
+  enter-combat: "<gradient:#9D00FF:#FF2A1F><bold>БОЙ</bold></gradient> <dark_gray>»</dark_gray> <white>Вы вступили в PvP-режим! Не выходите <red>{time} сек.</red> или вы погибнете!</white>"
+  leave-combat: "<gradient:#55ff55:#00aa00><bold>БОЙ</bold></gradient> <dark_gray>»</dark_gray> <white>Режим боя окончен. Вы можете безопасно выйти.</white>"
+  command-blocked: "<red>✖ Во время боя запрещены любые команды!</red>"
+  item-blocked: "<red>✖ Этот предмет заблокирован в режиме боя!</red>"
+  elytra-blocked: "<red>✖ Полёт на элитрах отключён в режиме боя!</red>"
+  quit-broadcast: "<gradient:#9D00FF:#FF2A1F><bold>БОЙ</bold></gradient> <dark_gray>»</dark_gray> <white>Игрок <red>{player}</red> вышел во время боя и погиб!</white>"
+  reloaded: "<green>✔ Конфигурация MagmaCombat перезагружена!</green>"
+  no-perm: "<red>✖ У вас нет прав!</red>"
+  
